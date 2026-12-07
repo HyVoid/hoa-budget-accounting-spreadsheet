@@ -1,139 +1,159 @@
-# Free HOA Budget Template, Cost Allocation & Accounting Spreadsheet (Excel & Web Tool)
-<img width="1080" height="790" alt="image" src="https://github.com/user-attachments/assets/2ba64fec-7b91-4e8a-944f-7830f80be4c8" />
+# HOA Budget Template, Cost Allocation & Accounting Spreadsheet (Excel)
 
+<img width="1080" height="790" alt="HOA Budget Template, Cost Allocation and Accounting Spreadsheet Overview" src="https://github.com/user-attachments/assets/2ba64fec-7b91-4e8a-944f-7830f80be4c8" />
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Platform](https://img.shields.io/badge/Platform-Web%20Browser%20%2B%20Microsoft%20Excel-informational.svg)
-![Tool Type](https://img.shields.io/badge/Category-HOA%20Accounting%20%26%20Property%20Management-success.svg)
-![User Level](https://img.shields.io/badge/Skill%20Level-Beginner%20Friendly%20(No%20Formulas%20Needed)-brightgreen.svg)
+![Platform](https://img.shields.io/badge/Platform-Microsoft%20Excel%20(365%20%2F%202021%2B)-informational.svg)
+![Category](https://img.shields.io/badge/Category-HOA%20Accounting%20%26%20Property%20Management-success.svg)
+![Skill Level](https://img.shields.io/badge/Skill%20Level-Beginner%20Friendly%20(No%20Formula%20Editing)-brightgreen.svg)
 
-<p><strong>An all-in-one, beginner-friendly <em>HOA budget template in Excel</em> and lightweight <em>HOA accounting software alternative</em> built for self-managed homeowners associations, condo boards, and small property managers. Instantly convert messy bank statements and raw CSV exports into categorized HOA operating expenses, capital reserve fund trackers, automated pro-rata owner fee assessments, and board-ready Budget vs. Actual variance reports—with zero monthly SaaS subscriptions, no accounting degree, and no formula editing required.</strong></p>
+An all-in-one **HOA budget template, cost allocation model, and operational accounting workbook in Microsoft Excel** built for self-managed homeowners associations, condo and townhome boards, and small property managers. Turn raw bank CSV exports and approved annual budgets into categorized HOA operating and reserve expenses, automated pro-rata owner fee assessments, exception-checked accounts payable logs, and board-ready Budget vs. Actual variance reports—without monthly property management SaaS fees or manual formula maintenance.
 
-> 💡 **New to GitHub? You don't need to touch any code files above!** Use the direct links below to open the calculator in your browser or download the ready-to-use Microsoft Excel spreadsheet directly to your computer:
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/hoa-budget-accounting-spreadsheet/) — Explore a representative HOA expense categorization, variance, and allocation workflow in your browser. This GitHub Pages experience demonstrates the problem-solving process; it does not include the full analysis capabilities, persistent records, or multi-sheet validation engine of the Excel workbook.
 >
-> 🌐 **[Launch the Free Web-Based HOA Budget Tracker & Online Cost Calculator](https://hyvoid.github.io/hoa-budget-accounting-spreadsheet/)** — *Instant browser-based HOA expense categorization and single-session financial audit (no login or installation).*
-> 
-> 📥 **[Download the Automated HOA Accounting & Budget Excel Template (.xlsx)](https://theseusworkshop.com/l/stwjpi?utm_source=github&utm_medium=GitHub%20README)** — *Reusable offline spreadsheet with pre-built auto-updating formulas, permanent reserve fund records, and a 30-day money-back guarantee.*
+> **Use the Excel workbook:** [Get the HOA Budget & Accounting Excel Workbook (.xlsx)](https://theseusworkshop.com/l/stwjpi?utm_source=github&utm_medium=GitHub%20README) — Download the complete, reusable offline Microsoft Excel workbook (Excel 365 / 2021+) with pre-built dynamic-array formulas, customizable vendor mapping rules, full duplicate/anomaly validation, and board reporting tabs.
 
 <img width="1436" height="790" alt="HOA Budget Template Excel Dashboard and Cost Allocation Calculator Preview" src="https://github.com/user-attachments/assets/17079dbe-86aa-4257-982c-c87d497cb5af" />
 
 ---
 
-## What This HOA Accounting Spreadsheet Helps You Track (Pain Points vs. Solutions)
+## Browser Trial vs. Excel Workbook at a Glance
 
-Instead of manually sorting through an unstructured bank ledger or paying hundreds of dollars a month for complex HOA management software, this **homeowners association bookkeeping template** maps common community financial bottlenecks directly to automated tracking solutions:
+The GitHub Pages browser trial and the downloadable Excel workbook address the same HOA financial control workflow, but they serve different purposes. The browser trial lets you walk through a representative input-to-output flow online to see how the methodology works, while the **Excel Workbook (`.xlsx`)** is the full operational tool containing all 11 structured worksheets across five architectural layers for recurring monthly closes and multi-year HOA recordkeeping.
 
-| Common HOA Bookkeeping Pain Point | What It Helps You Track (Core Metrics) | Automated Spreadsheet Solution |
+| Capability / Component | Browser Trial (GitHub Pages) | Excel Workbook (`.xlsx`) |
+| :--- | :---: | :---: |
+| **Best For** | Exploring a representative HOA categorization and allocation flow before adopting the workbook | Running recurring monthly HOA bookkeeping, reserve tracking, vendor audits, and board reporting on real community data |
+| **Privacy & Offline Use** | Runs in a web browser; do not upload production or confidential HOA data without independently reviewing current data-handling behavior (this README does not claim local-only processing or zero retention) | Runs locally offline in Microsoft Excel (365 / 2021+); files stay on your own device or chosen storage |
+| **Save & Reuse Work** | Single-session walkthrough; not built for permanent multi-month or multi-year recordkeeping | Reusable local `.xlsx` file supporting up to ~50,000 transaction rows/year and ~2,000 residential units across fiscal years |
+| **Core Architecture** | Simplified, representative web logic | Complete 11-sheet, 5-layer workbook (`SYS`, `DIM`, `INP`, `ENG`, `RPT`, `DASH`) with dynamic-array formulas |
+| **Chart of Accounts & Vendor Keyword Mapping** | Representative expense categorization walkthrough | Customizable `DIM_CostMapping` dictionary + automated `ENG_CostCleansing` classification with explicit `Unmapped` routing |
+| **Operating Budget vs. Actual & Variance Alerts** | Illustrative variance view | Full 12-month `RPT_MonthlySummary` matrix + `RPT_BudgetVariance` with configurable overrun thresholds and burn-rate alerts |
+| **Pro-Rata Owner Cost Allocation** | Basic allocation demonstration | Full `DIM_Owners` & `ENG_Allocation` engine computing square-footage, equal-share, and custom-weighted assessments side by side |
+| **Accounts Payable Duplicate & Exception Audit** | — *(full audit layer requires Excel)* | Dedicated `SYS_Validation` engine flagging same-payee/same-amount duplicate windows, unmapped entries, and negative reversals |
+| **Board Management Dashboard** | Representative summary view | Complete `DASH_Management` KPI and Top-5 budget overrun view driven downstream from validated reporting sheets |
+| **Access** | [Open Browser Trial](https://hyvoid.github.io/hoa-budget-accounting-spreadsheet/) | [Get Excel Workbook (.xlsx)](https://theseusworkshop.com/l/stwjpi?utm_source=github&utm_medium=GitHub%20README) |
+
+---
+
+## What It Helps You Track
+
+Instead of manually sorting an unstructured bank ledger or paying recurring per-unit fees for enterprise HOA software, this workbook maps common homeowners association financial bottlenecks directly to structured inputs, controls, and board-ready outputs:
+
+| Common HOA Financial Pain Point | What the Workbook Handles (Inputs, Rules & Controls) | Result or Board Decision Supported |
 | :--- | :--- | :--- |
-| **Messy Bank CSV Exports & Uncategorized Spend** | **Chart of Accounts (COA) & Monthly Operating Expenses** (Landscaping, Utilities, Insurance, Pool, Legal) | Automatically maps raw bank descriptions and vendor payments into a standardized HOA operating budget and capital reserve taxonomy. |
-| **Unexpected Maintenance & Utility Overruns** | **Real-Time Budget vs. Actual Variance & Burn Rate** (YTD Spend, Remaining Budget %, Overrun Alerts) | Generates instant performance dashboards with visual warning flags the moment any property maintenance category exceeds your safety threshold. |
-| **Unfair or Confusing HOA Dues & Special Assessments** | **Unit-Level HOA Fee Assessments & Pro-Rata Cost Pools** (Square Footage, Equal Share, Custom Entitlements) | Calculates exact homeowner dues and emergency special assessments per residential unit based on your community's CC&R allocation rules. |
-| **Double-Paid Vendor Bills & Bookkeeping Mistakes** | **Accounts Payable (AP) Audit Trail & 1099 Vendor Ledger** (Duplicate Invoices, Refunds, Reversals, Unmapped Rows) | Scans thousands of rows to flag same-vendor, same-amount duplicate payments and isolates negative bank reversals before reports go to the board. |
-| **2-Hour Arguments at HOA Board Meetings** | **AGM Board Packet Summary & Executive KPIs** (Total Cash Burn, Average Cost per Door, Top 3 Financial Risks) | Condenses complex general ledgers into a 1-page management summary so volunteer board members can approve budgets in minutes. |
+| **Messy Bank CSV Exports & Uncategorized Spend** | **Chart of Accounts (COA) & Keyword Mapping (`DIM_CostMapping`, `ENG_CostCleansing`)** across landscaping, utilities, insurance, pool, legal, and reserve categories | Automatically standardizes dates and maps raw bank descriptions into consistent Operating vs. Reserve categories while isolating unmapped rows |
+| **Unexpected Maintenance & Utility Overruns** | **Monthly & YTD Budget vs. Actual Variance (`RPT_MonthlySummary`, `RPT_BudgetVariance`)** tracking YTD spend, burn rate, remaining budget %, and threshold alerts | Highlights specific overspending cost centers early—before reserve balances are silently depleted |
+| **Disputed HOA Dues & Special Assessments** | **Unit-Level Cost Pools & Pro-Rata Allocation (`DIM_Owners`, `ENG_Allocation`)** supporting square footage, equal share, and custom unit weightings | Produces transparent, auditable homeowner assessments aligned with your community's CC&R rules |
+| **Double-Paid Vendor Bills & Unnoticed Reversals** | **Accounts Payable Exception Audit (`SYS_Validation`)** checking same-payee, same-amount payments within a configurable date window plus credits and refunds | Quarantines suspected duplicate payments, negative reversals, and unmapped rows for treasurer review before reports go to the board |
+| **Long, Unfocused HOA Board Meetings** | **Executive KPI & Top-5 Overrun Summary (`DASH_Management`)** combining total cash burn, cost per unit, health indicators, and ranked variances | Condenses general ledger detail into a 1-page board review so volunteer directors can focus on the top financial priorities |
 
 ---
 
-## Quick Start Tutorial: 1-Minute HOA Bookkeeping & Automated Monthly Close
+## Quick Start Workflow
 
-Commercial accounting principles and HOA cost allocation rules can be complicated, **but using this tool requires zero financial expertise**. Every lookup rule, variance threshold, and pro-rata distribution formula is already pre-built and locked in behind the scenes. 
+The Excel workbook is structured so that volunteer treasurers and property managers can run a consistent monthly close without writing `VLOOKUP` formulas, refreshing Pivot Tables, or dragging formulas down rows.
 
-### Step 1: Set Your HOA Fiscal Year & Assessment Rules (30 Seconds)
-Open the control panel and select your active fiscal year, reporting month, currency, and budget variance alert threshold (e.g., flag any category exceeding budget by more than 10%). Choose your community's default **HOA dues calculation method**—such as equal split per door, square-footage pro-rata, or custom percentage of interest. Set these parameters once and forget them.
+### Step 1: Configure Fiscal Period, Thresholds & Allocation Rules (`SYS_Parameters`)
+Set your active fiscal year, reporting month, currency, budget overrun warning threshold (for example, 10%), duplicate-payment lookback window (in days), and default HOA dues allocation method (square footage or equal split). These central parameters control every downstream sheet automatically.
 
-### Step 2: Copy & Paste Raw Bank Transactions and Budgets (15 Seconds)
-Export your monthly checking or reserve account statement from your bank (CSV or Excel) and **paste the raw rows directly into the input tab**. Paste your annual approved HOA budget and unit owner list into their matching tables. 
-* **No manual data entry:** Works directly with raw property bank statements, utility bills, and vendor payment logs.
-* **Zero formula maintenance:** You never need to write a `VLOOKUP`, build a Pivot Table, or **even double-click the corner of a cell to drag formulas down**.
+### Step 2: Maintain Master Data (`DIM_CostMapping` & `DIM_Owners`)
+Set up your community's unit roster—including unit IDs, owner names, square footage, and allocation weights—along with your vendor keyword-to-category mapping dictionary. Once configured, you only update these tables when units change hands or a new recurring vendor appears.
 
-### Step 3: Review Instant Board-Ready Financial Dashboards (15 Seconds)
-Click over to the dashboard tab. The automated spreadsheet engine instantly cleans dates, categorizes vendors into your **HOA chart of accounts**, flags duplicate invoices, calculates unit-level cost allocations, and highlights your top budget overruns in high-contrast colors. In **under 1 minute**, you know exactly where the community stands and what decision the board needs to make first.
+### Step 3: Paste Raw Bank Transactions & Approved Budgets (`INP_Transactions` & `INP_Budget`)
+Export your monthly checking or reserve account activity from your bank and paste raw transaction rows (date, reference, payee, description, amount) into `INP_Transactions`, alongside your approved monthly and annual budget in `INP_Budget`. Positive amounts represent expenses; negative amounts represent refunds, credits, or reversals.
 
-### Step 4: Download the Reusable Excel Template for Effortless Monthly Bookkeeping
-Once you see how fast the web calculator audits your current month, switch to the permanent offline Excel template to put your monthly bookkeeping on autopilot.
+### Step 4: Run Exception Checks (`SYS_Validation`)
+Before trusting any totals, inspect `SYS_Validation`. The workbook automatically surfaces suspected duplicate vendor payments within your configured date window, flags negative reversals, and isolates any `Unmapped` transactions so you can add a keyword rule in `DIM_CostMapping` instead of overriding formulas.
 
-> 🚀 **Become a Confident HOA Financial Analyst in 1 Minute—With 1-Click Copy & Paste**
-> 
-> Why spend your weekends fighting broken spreadsheet cells or reconciling vendor receipts line by line? Our **pre-built HOA Excel template** has every dynamic formula, automatic vendor-matching rule, and self-updating chart already wired together. You don't even need to drag or copy a single formula—just download the file locally, paste your raw bank data, and get instant, error-free financial clarity. Free up your busy season to focus on real community improvements while making 100% defensible board decisions.
-> 
-> 👉 **[Download the Reusable HOA Budget & Accounting Excel Template Here (.xlsx)](https://theseusworkshop.com/l/stwjpi?utm_source=github&utm_medium=GitHub%20README)** *(Instant local download • Auto-updating formulas • Lifetime reusable across fiscal years)*
+### Step 5: Review Reports & Issue Board Outputs (`RPT_*`, `ENG_Allocation`, `DASH_Management`)
+Review the 12-month expenditure matrix (`RPT_MonthlySummary`), ranked Budget vs. Actual overruns (`RPT_BudgetVariance`), and unit-level cost allocations (`ENG_Allocation`). Use `DASH_Management` to walk board members through total cash burn, top variances, and immediate action items.
+
+> **Trying the workflow first?** You can experience a simplified walkthrough of Steps 3–5 using sample data in the [GitHub Pages browser trial](https://hyvoid.github.io/hoa-budget-accounting-spreadsheet/). Persistent master tables, configurable duplicate-window validation, full 12-month matrices, and multi-period reuse require the [Excel workbook (.xlsx)](https://theseusworkshop.com/l/stwjpi?utm_source=github&utm_medium=GitHub%20README).
 
 ---
 
-## Manual Bookkeeping vs. Automated HOA Accounting Spreadsheet
+## The Business Logic & Methodology
 
-See how this plug-and-play **HOA financial management template** compares to building a basic spreadsheet from scratch:
+### The Industry Logic Behind HOA Financial Control (and 4 Costly Blind Spots)
 
-| HOA Financial Management Task | Standard Manual Excel Sheet (From Scratch) | Automated HOA Accounting Template (This Tool) |
+> **Operational Principle:** Self-managed HOA financial crises rarely happen because money disappears overnight—they happen when aggregate bank balances, informal cost splits, and unvalidated ledgers mask category-level deficits until cash reserves are already under strain.
+
+Most basic HOA spreadsheets fail not because of broken arithmetic, but because they leave four structural blind spots unchecked:
+
+#### 1. The "Cash in the Bank" Illusion (Total Balance vs. Category Burn Rate)
+- **What happens in practice:** A board looks at a single checking balance—for example, $60,000 in the bank—and concludes the association is comfortably on budget.
+- **Why the common approach fails:** A lump-sum bank balance blends long-term capital reserves (such as $45,000 earmarked for future roof replacement) with current operating cash, while hiding category-level overspending.
+- **The consequence:** By late summer, landscaping or utility categories may have already consumed 140% of their annual budget, forcing last-minute reserve borrowing or sudden dues hikes.
+- **How this workbook addresses it:** `RPT_MonthlySummary` and `RPT_BudgetVariance` separate expenditure by Chart of Accounts category, track YTD burn rate against YTD approved budget, and trigger threshold-based overrun alerts (`🔴`, `🟡`, `🟢`) the month a category drifts off plan.
+
+#### 2. The "Equal Split" Trap (Violating CC&R Cost Allocation Rules)
+- **What happens in practice:** When a shared exterior repair, master insurance bill, or private road expense arrives, a volunteer divides the total equally by the number of units.
+- **Why the common approach fails:** Many condo, townhome, and planned community CC&Rs legally mandate allocation by **unit square footage** or **percentage of ownership interest** rather than equal split per door.
+- **The consequence:** Manual calculator work leads to rounding discrepancies, under-collected assessments, or homeowner challenges from smaller-unit owners who were overcharged.
+- **How this workbook addresses it:** `ENG_Allocation` links the active period's eligible common-cost pool directly to `DIM_Owners`, computing square-footage and equal-share assessments side by side so the board can verify both views and apply the governing rule consistently.
+
+#### 3. Silent Money Leaks (Duplicate Vendor Invoices & "Miscellaneous" Dumping)
+- **What happens in practice:** Volunteer treasurers typically rotate every 12 to 24 months. During handoffs, a recurring landscaping invoice, pool bill, or repair deposit gets paid twice—or unfamiliar bank debits are parked in a catch-all "Miscellaneous" row.
+- **Why the common approach fails:** Standard ledger tabs sum every row indiscriminately without checking for repeated payee/amount patterns or uncategorized descriptions.
+- **The consequence:** Duplicate payments go unrecovered, refunds distort true operating spend, and year-end reviews require hours of manual receipt hunting.
+- **How this workbook addresses it:** `ENG_CostCleansing` refuses to hide unmatched descriptions—explicitly routing them to an `Unmapped` state—while `SYS_Validation` scans the ledger for same-payee, same-amount payments inside your configured day window and isolates negative credits/reversals for sign-off.
+
+#### 4. Board Meeting Analysis Paralysis (Drowning in Rows Instead of Decisions)
+- **What happens in practice:** Volunteer directors receive a 400-row bank printout at a monthly board meeting.
+- **Why the common approach fails:** Unfiltered transaction lists treat a $25 supply purchase and a $9,000 recurring water-leak overrun with equal visual weight.
+- **The consequence:** Meetings stall on minor receipts while structural budget overruns go unaddressed until the Annual General Meeting (AGM).
+- **How this workbook addresses it:** `RPT_BudgetVariance` ranks categories by absolute overrun, and `DASH_Management` surfaces the Top-5 overruns, total cash burn, and system validation health at the top of the report—turning raw transactions into a prioritized decision funnel.
+
+---
+
+### Why HOA Accounting Principles Sound Simple — But Manual Spreadsheets Break Down
+
+Categorizing expenses, checking budgets, and splitting costs across units looks easy in Month 1. It breaks down over a real fiscal year because six operational factors interact continuously across tabs, months, and volunteer handoffs:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
 | :--- | :--- | :--- |
-| **General Ledger (GL) & Vendor Categorization** | Treasurer must manually read and type expense categories for hundreds of bank rows every month. | Built-in **keyword mapping engine** auto-assigns recurring vendors (e.g., water, trash, lawn care) into Operating vs. Reserve funds. |
-| **Operating Budget vs. Actual Tracking** | Board discovers maintenance cash shortages only at year-end after reserve accounts are drained. | Automated **monthly and YTD variance tracking** triggers visual alerts the moment a cost center overspends. |
-| **Accounts Payable (AP) Duplicate Invoice Audit** | Double-paid landscaping or repair bills slip through unnoticed in long transaction lists. | Algorithmic audit scan flags identical vendor amounts within your custom date window as **potential duplicate payments**. |
-| **Special Assessment & Condo Fee Allocation** | Splitting shared repair costs across variable unit sizes leads to broken formulas and homeowner disputes. | Automated **pro-rata cost allocation calculator** distributes shared expenses by square footage, equal share, or custom weightings. |
-| **Bank Refunds, Credits & Reversal Handling** | Refunded vendor deposits and bank reversals distort actual operating spend totals. | Negative entries and credits are automatically quarantined into an **Exception Review Queue** for treasurer sign-off. |
-| **Annual General Meeting (AGM) Prep Time** | Takes 5–10 hours of manual formatting to assemble a readable financial report for homeowners. | Generates a **board-ready HOA financial packet** in 60 seconds showing cash burn, cost per unit, and top action items. |
+| **Inconsistent Bank Descriptions & Vendor Names** | Treasurers manually re-type categories for hundreds of rows every month; inconsistent spelling splits one expense across multiple labels | `DIM_CostMapping` centralizes keyword-to-category rules; `ENG_CostCleansing` auto-classifies rows via `XLOOKUP`/`SEARCH` and flags unrecognized items as `Unmapped` |
+| **Shifting Reporting Periods (MTD vs. YTD)** | Updating from August to September requires manually editing `SUM` ranges across summary, variance, and allocation sheets | `SYS_Parameters!C5:C6` controls the active year and month centrally, automatically updating `ENG_Allocation`, `RPT_MonthlySummary`, `RPT_BudgetVariance`, and `DASH_Management` |
+| **Mixed Allocation Policies Across Units** | Copying a unit list into ad-hoc assessment tabs causes broken weights, rounding drift, and hidden formulas when comparing equal vs. square-footage splits | `DIM_Owners` stores unit areas and weights once; `ENG_Allocation` calculates square-footage and equal-share obligations in parallel from the same active cost pool |
+| **Duplicate Payments, Refunds & Credits** | Negative reversals silently net against unrelated costs, and double-paid vendor bills vanish inside long bank exports | `SYS_Validation` applies a configurable `COUNTIFS` lookback window (`SYS_Parameters!C8`) for potential duplicates and isolates negative/unmapped records into an exception queue |
+| **Growing Transaction Lists** | Pasting new rows requires dragging formulas down manually—one missed cell quietly drops expenses from totals | Dynamic-array formulas (`LET`, `FILTER`, `BYROW`, `MAKEARRAY`, `HSTACK`) expand automatically as new transactions and units are pasted |
+| **Mixed Calculation & Presentation Tabs** | Editing a chart or board summary accidentally overwrites live accounting formulas during meeting prep | A strict one-directional 5-layer architecture keeps `DASH_Management` purely downstream of validated reporting sheets |
 
 ---
 
-## Who This Is For: Role-Specific HOA & Property Management Use Cases
+### Everyday DIY Spreadsheets vs. This Workbook
 
-This template is engineered for volunteers and operators who need professional financial controls without the $300+/month minimum fees and steep learning curves of enterprise property software (like AppFolio, Buildium, or Yardi):
-
-* **Volunteer HOA Board Treasurers & Presidents:** The ideal **self-managed HOA accounting spreadsheet** for neighborhood volunteers who took over the books with no formal accounting training and need a foolproof way to track dues, control vendor costs, and present transparent reports at Annual General Meetings (AGMs).
-* **Self-Managed Condo & Townhome Associations:** Built for small-to-midsize **condo association boards (10 to 250 units)** that share roof, elevator, pool, and master insurance expenses and need an accurate **condo fee and special assessment calculator** based on unit square footage or percentage of ownership.
-* **Independent Property Managers & Portfolio Operators:** A standardized **property management budget Excel template** for boutique managers overseeing 5–20 smaller residential associations (HOAs, POAs, Co-ops) who need uniform monthly client reporting without paying per-unit software fees.
-* **Real Estate Bookkeepers & Fractional CPAs:** A fast **general ledger cleanup and reconciliation tool** for bookkeepers hired to organize messy year-end homeowner association bank statements for tax filing (Form 1120-H) or annual financial reviews.
-
-*(Technical Capacity Note: This spreadsheet engine comfortably processes up to 50,000 transaction rows per fiscal year and up to 2,000 residential units. For massive master-planned communities requiring automated ACH rent collection, a full ERP database is recommended.)*
-
----
-
-## When to Use This HOA Financial Template: High-Stakes Community Scenarios
-
-Search engines and homeowners ask tough financial questions when community crises hit. Use this tool to solve these exact high-stakes scenarios:
-
-### 1. How to Calculate an Emergency HOA Special Assessment (Roof, Road, or Structural Repair)
-When an unbudgeted $50,000 capital repair hits, guessing the fee per homeowner causes immediate community backlash. Paste the repair quote into the **HOA cost allocation calculator** to instantly compare how much each unit owes under square-footage weighting vs. equal split—and model how much can be absorbed by your existing **capital reserve fund** before raising monthly HOA dues.
-
-### 2. How to Clean Up Messy HOA Books After Developer Turnover or Treasurer Resignation
-Newly self-managed communities or incoming treasurers often inherit a shoebox of receipts and 12 months of uncategorized bank PDFs/CSVs. Use the **automated keyword categorization rules** to turn a full year of raw bank transactions into a clean, audited **HOA income and expense statement** in one afternoon.
-
-### 3. How to Audit Vendor Contracts & Justify HOA Dues Increases to Homeowners
-When inflation pushes utility, insurance, and landscaping costs up, homeowners demand proof before approving a budget increase. Use the **Budget vs. Actual variance dashboard** and **historical vendor spend breakdown** to show homeowners the exact dollar-for-dollar cost drivers per residential unit—turning emotional board meetings into objective, fact-based approvals.
+| Real-World Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Monthly Transaction Categorization** | Manually reading bank CSVs and typing categories row by row, leading to inconsistent labels across treasurers | Automated keyword matching in `ENG_CostCleansing` driven by a maintainable `DIM_CostMapping` dictionary |
+| **Budget vs. Actual Monitoring** | Checking aggregate totals quarterly or discovering category deficits at year-end | Automated monthly matrix (`RPT_MonthlySummary`) and ranked YTD variance alerts (`RPT_BudgetVariance`) tied to a central warning threshold |
+| **Duplicate Bill & Reversal Checks** | Visual spot-checking of long transaction lists or relying on memory | Dedicated `SYS_Validation` exception table scanning for same-payee/same-amount windows, unmapped rows, and negative entries |
+| **Dues & Special Assessment Modeling** | Rebuilding manual formulas per repair project, often exposing only one split method | Parallel square-footage and equal-share allocation engine (`ENG_Allocation`) linked to `DIM_Owners` |
+| **AGM & Board Packet Preparation** | Spending hours reformatting raw tables and charts before every board meeting | Downstream `DASH_Management` view automatically surfacing KPIs, validation status, and Top-5 overruns once new rows are pasted |
 
 ---
 
-## The Business Logic & Methodology: Eliminating Hidden HOA Financial Blind Spots
+## Who Uses This Workbook & Supported Scenarios
 
-Most self-managed HOA financial crises do not happen because someone stole money. They happen because well-meaning volunteers rely on basic bank balances or manual spreadsheets that hide **four critical financial blind spots**. 
+### Intended Users
 
-Here are the objective financial facts—and how this template's built-in business logic automatically protects you from them:
+- **Volunteer HOA Board Treasurers & Presidents:** Self-managed neighborhood volunteers who inherited the books without formal accounting software and need a clear, repeatable workflow to track dues, control vendor spending, and present transparent financials at board meetings and AGMs.
+- **Self-Managed Condo & Townhome Associations (10–250+ Units):** Boards sharing roof, elevator, pool, landscaping, and master insurance costs that need an auditable **condo fee and special assessment calculator** aligned with unit square footage or ownership percentages.
+- **Independent Property Managers & Boutique Portfolio Operators:** Managers overseeing 5–20 smaller residential associations (HOAs, POAs, Co-ops) who want standardized monthly reporting without enterprise per-unit subscription fees.
+- **Real Estate Bookkeepers & Fractional CPAs:** Practitioners organizing uncategorized year-end HOA bank statements for annual financial reviews or HOA tax preparation (such as Form 1120-H prep).
 
-### Blind Spot 1: The "Cash in the Bank" Illusion (Total Balance vs. Category Burn Rate)
-* **The Objective Fact:** Having $60,000 in the HOA checking account does **not** mean your community is on budget. If $45,000 of that cash belongs to your long-term roof replacement reserve fund, and your landscaping and water bills have already burned through 140% of their annual budget by August, your HOA is actually operating in a severe deficit.
-* **How the Template Solves It:** Instead of looking at one lump-sum bank balance, the engine separates **Operating Costs vs. Reserve Funds** and calculates real-time **Budget vs. Actual Variance (% and $)** for every single category. Visual red-flag alerts warn you the exact month a category starts overspending, giving you time to adjust before cash runs out.
+### High-Stakes Community Scenarios
 
-### Blind Spot 2: The "Equal Split" Trap (Violating CC&R Cost Allocation Rules)
-* **The Objective Fact:** In many condos, townhomes, and planned communities, the governing documents (CC&Rs) legally require shared expenses—like exterior insurance, roof repairs, or private road paving—to be split by **unit square footage** or **percentage of interest**, not equally per door. Calculating this manually on a calculator often leads to math errors, under-collected funds, or legal challenges from owners who were overcharged.
-* **How the Template Solves It:** The built-in **HOA Common-Cost Allocation Engine** automatically links your total category spend to your unit registry. With one click, it calculates the exact dollar liability for every unit across equal-share, square-footage, or custom weighted rules—100% math-verified and transparent for owners to inspect.
+1. **Modeling an Emergency HOA Special Assessment (Roof, Road, or Structural Repair):** Paste a major repair quote into the cost allocation workflow to compare per-unit homeowner obligations under square-footage weighting vs. equal split—and evaluate how much your reserve fund can absorb before adjusting regular dues.
+2. **Cleaning Up Messy HOA Books After Developer Turnover or Treasurer Resignation:** Use `DIM_CostMapping` keyword rules and `SYS_Validation` exception checks to turn 12 months of raw bank CSVs into a categorized income-and-expense summary and audit trail.
+3. **Auditing Vendor Contracts & Explaining HOA Dues Increases:** Use `RPT_BudgetVariance` and the 12-month expenditure matrix to show homeowners exact dollar-for-dollar drivers behind utility, insurance, or landscaping increases—grounding board votes in verifiable numbers.
 
-### Blind Spot 3: Silent Money Leaks (Duplicate Vendor Invoices & "Miscellaneous" Dumping)
-* **The Objective Fact:** Volunteer treasurers typically rotate every 12 to 24 months. During handoffs, it is remarkably common for a landscaping invoice, pool service bill, or repair deposit to be paid twice—or for thousands of dollars of unreviewed checks to be dumped into a vague "Miscellaneous" row where no one questions them.
-* **How the Template Solves It:** The template includes an **Automated Accounts Payable Audit & Exception Detector**. It automatically scans your ledger to flag same-vendor, same-amount payments made within a configurable window (e.g., 7 to 30 days), isolates negative reversals, and highlights any unmapped transaction so zero dollars slip through unverified.
+### Scope & Operating Boundaries
 
-### Blind Spot 4: Board Meeting Analysis Paralysis (Drowning in Rows Instead of Decisions)
-* **The Objective Fact:** If you hand 5 volunteer board members a 400-row bank printout at a Tuesday night meeting, they will spend 90 minutes debating a $25 office supply receipt while completely missing a $9,000 structural water leak trend. Raw data paralyzes beginners; prioritized summaries drive action.
-* **How the Template Solves It:** The model operates as a **decision-support funnel**. It filters out routine, on-budget noise and automatically ranks your **Top Budget Overruns, Cash Burn Rate, and Cost Per Unit** at the very top of the dashboard—allowing a complete beginner to spot the #1 financial priority in under 60 seconds.
-
----
-
-## About Theseus Workshop & More Plug-and-Play Business Templates
-
-This **HOA Cost Allocation & Budget Tracking Engine** is developed and maintained by **[Theseus Workshop](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)**—a studio dedicated to turning complex financial, operational, and commercial frameworks into **zero-setup, plug-and-play spreadsheet tools** for non-technical operators, solo founders, and community leaders.
-
-We believe you shouldn't need an MBA, a data science team, or a $500/month software subscription to make crystal-clear financial decisions. Every Theseus Workshop tool is built on the same principle: **we lock the complex business math and automated formulas under the hood, so you can simply copy, paste, and act on the insights in 1 minute.**
-
-* 📥 **[Get the Full Reusable HOA Budget & Accounting Excel Template (.xlsx)](https://theseusworkshop.com/l/stwjpi?utm_source=github&utm_medium=GitHub%20README)** — *Download the unlocked offline Excel version with automated vendor mapping, reserve tracking, and a 30-day no-questions-asked refund guarantee.*
-* 🧰 **[Explore All Automated Excel Templates & Business Decision Tools at TheseusWorkshop.com](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)** — *Browse our complete library of plug-and-play financial trackers, operational calculators, and no-code management systems on our official store.*
+- **Software Requirement:** Built for **Microsoft 365 or Excel 2021+** (relies on dynamic-array functions such as `LET`, `FILTER`, `XLOOKUP`, `BYROW`, `MAKEARRAY`, `HSTACK`, and `VSTACK`). Older versions such as Office 2016 may display `#NAME?` errors.
+- **Operating Envelope:** Designed for up to approximately **50,000 transaction rows per fiscal year** and **2,000 owner units**.
+- **Out of Scope:** This workbook is a **decision-support and operational control layer**, not a statutory GAAP accounting system, tax filing platform, or automated ACH dues-collection ERP. Larger master-planned communities requiring live bank feeds, automated resident billing portals, or multi-user concurrent database access should use dedicated ERP software.
 
 ---
 
@@ -142,9 +162,13 @@ We believe you shouldn't need an MBA, a data science team, or a $500/month softw
 <details>
 <summary>For technical reviewers, Excel practitioners, and collaborators</summary>
 
+### Browser Trial vs. Full Workbook Scope
+
+The GitHub Pages browser trial implements a simplified client-side walkthrough to demonstrate how raw HOA transactions flow into categorized budgets, variance indicators, and unit allocations. It intentionally omits the full 11-worksheet Excel architecture, persistent master dictionaries, configurable multi-day duplicate-detection controls, and multi-period dynamic-array reporting layers documented below.
+
 ### Workbook Architecture
 
-The workbook follows a deliberately one-directional architecture:
+The Excel workbook follows a deliberately one-directional architecture:
 
 ```text
 Configuration & Master Data
@@ -205,7 +229,7 @@ Parameters ───────→ Calculation & Reporting Controls
 Reporting ────────→ Management Dashboard
 ```
 
-The model therefore avoids using the management dashboard as an independent calculation layer. Dashboard metrics are downstream outputs of the reporting and allocation logic.
+The model avoids using the management dashboard as an independent calculation layer. Dashboard metrics are downstream outputs of the reporting and allocation logic.
 
 ### Three Traps That Catch Even Experienced HOA Finance Practitioners
 
@@ -314,10 +338,10 @@ The workbook also exposes both allocation calculations simultaneously, allowing 
 
 The validation layer explicitly looks for:
 
-* suspected duplicate payments;
-* transactions that could not be mapped to a cost category;
-* negative or reversal transactions;
-* anomalous records requiring review.
+- suspected duplicate payments;
+- transactions that could not be mapped to a cost category;
+- negative or reversal transactions;
+- anomalous records requiring review.
 
 This matters because a transaction can be financially present while still being analytically unreliable.
 
@@ -346,7 +370,7 @@ The resulting diagnostic table filters the source population down to records req
 
 ### Example Scenario
 
-Consider an HOA reviewing September 2026 expenditure with the active reporting month set to September.
+Consider an illustrative HOA reviewing September 2026 expenditure with the active reporting month set to September.
 
 The transaction layer contains recurring vendor payments, maintenance expenses, and other community operating costs. The model first standardizes transaction dates and references, then maps transaction descriptions against the maintained cost-category dictionary.
 
@@ -382,8 +406,6 @@ The management implication is straightforward:
 3. verify the applicable allocation basis before communicating owner-level charges;
 4. review any duplicate, unmapped, or reversal transactions before treating the reported figures as final.
 
-The model is designed to make these questions visible in sequence rather than requiring the board to reconstruct them manually from raw transactions.
-
 ### Formula Reference
 
 The workbook relies on Excel 365 dynamic-array functions to keep calculation areas synchronized with growing transaction and owner datasets. The formulas are intentionally separated by responsibility: source synchronization, classification, allocation, validation, aggregation, and variance analysis.
@@ -410,12 +432,12 @@ The workbook relies on Excel 365 dynamic-array functions to keep calculation are
 
 **Key logic:**
 
-* `FILTER` removes unused transaction rows.
-* `SEQUENCE` generates a contiguous audit ID.
-* `YEAR` and `MONTH` create reporting dimensions.
-* `HSTACK` assembles the standardized calculation array.
+- `FILTER` removes unused transaction rows.
+- `SEQUENCE` generates a contiguous audit ID.
+- `YEAR` and `MONTH` create reporting dimensions.
+- `HSTACK` assembles the standardized calculation array.
 
-The calculation begins at `A4` and spills through the populated transaction population. 
+The calculation begins at `A4` and spills through the populated transaction population.
 
 </details>
 
@@ -452,7 +474,7 @@ The calculation begins at `A4` and spills through the populated transaction popu
 )
 ```
 
-The important design decision is that an unsuccessful match does **not** disappear from the calculation. It becomes an explicit `Unmapped` state and can subsequently be surfaced by the validation layer. 
+The important design decision is that an unsuccessful match does **not** disappear from the calculation. It becomes an explicit `Unmapped` state and can subsequently be surfaced by the validation layer.
 
 </details>
 
@@ -494,7 +516,7 @@ The important design decision is that an unsuccessful match does **not** disappe
 )
 ```
 
-This creates the routing signal consumed by the allocation engine and the exception state consumed by validation. 
+This creates the routing signal consumed by the allocation engine and the exception state consumed by validation.
 
 </details>
 
@@ -559,7 +581,7 @@ The reporting period is therefore controlled centrally rather than embedded in t
 )
 ```
 
-Both major allocation scenarios remain visible. This is important for governance because the final assessment is not the only relevant number; the underlying allocation basis must also remain auditable. 
+Both major allocation scenarios remain visible. This is important for governance because the final assessment is not the only relevant number; the underlying allocation basis must also remain auditable.
 
 </details>
 
@@ -582,7 +604,7 @@ is_unmap = cur_c = "待分类(Unmapped)"
 is_neg = cur_a < 0
 ```
 
-The configured duplicate window comes from `SYS_Parameters!$C$8`, so the control period can be changed without rewriting the validation formula. 
+The configured duplicate window comes from `SYS_Parameters!$C$8`, so the control period can be changed without rewriting the validation formula.
 
 </details>
 
@@ -624,7 +646,7 @@ The configured duplicate window comes from `SYS_Parameters!$C$8`, so the control
 )
 ```
 
-The matrix replaces repetitive month-by-month calculation blocks with one dynamic calculation structure. 
+The matrix replaces repetitive month-by-month calculation blocks with one dynamic calculation structure.
 
 </details>
 
@@ -658,9 +680,9 @@ The matrix replaces repetitive month-by-month calculation blocks with one dynami
 
 This gives management three different views of the same cost category:
 
-* total annual consumption to date;
-* current-month expenditure;
-* contribution to total YTD spending.
+- total annual consumption to date;
+- current-month expenditure;
+- contribution to total YTD spending.
 
 </details>
 
@@ -701,7 +723,7 @@ IF(
 )
 ```
 
-The complete variance calculation is sorted by absolute overrun so the largest problem categories appear first.  
+The complete variance calculation is sorted by absolute overrun so the largest problem categories appear first.
 
 </details>
 
@@ -735,7 +757,7 @@ A representative Top-5 overrun extraction is:
 )
 ```
 
-The management layer therefore answers the operational question **“Where should the board look first?”** rather than creating another independent source of financial numbers. 
+The management layer therefore answers the operational question **"Where should the board look first?"** rather than creating another independent source of financial numbers.
 
 </details>
 
@@ -785,8 +807,6 @@ The architecture was designed with explicit input-to-output traceability.
 | Monthly reporting output   | `RPT_MonthlySummary` | Management analysis                      | Closed loop |
 | Variance output            | `RPT_BudgetVariance` | Dashboard / Top-5 overrun analysis       | Closed loop |
 
-The source implementation explicitly records these input and output dependencies as having passed the cross-check. 
-
 ### Operational SOP
 
 The intended monthly operating cycle is deliberately short:
@@ -803,124 +823,75 @@ Maintain Mapping Rules
 Review Dashboard & Allocation Output
 ```
 
-1. **Update the reporting period.**
-   Change the active month in `SYS_Parameters`.
-
-2. **Append the latest transactions.**
-   Add the latest bank or payment records to the transaction input area. Expenditure remains positive; refunds or reversals remain negative.
-
-3. **Review validation.**
-   Check the system health indicator and investigate the exception table before treating the reporting output as final.
-
-4. **Maintain classification rules.**
-   If recurring transactions appear as `Unmapped`, add the appropriate keyword and category mapping to the master dictionary.
-
-5. **Issue management output.**
-   Review the dashboard and variance report. Where required, use the allocation output for owner-level assessment or statement preparation.  
-
-### Maintenance & Operating Boundaries
-
-The workbook is designed for **Microsoft 365 or Excel 2021+** because its calculation engine depends on modern dynamic-array functionality. Older versions such as Office 2016 may produce `#NAME?` errors. 
-
-The recommended operating envelope is:
-
-* up to approximately **50,000 transaction rows per year**;
-* up to approximately **2,000 owner units**;
-* centralized maintenance of mapping and owner master data;
-* automatic calculation mode enabled;
-* no manual entries inside formula spill ranges.
-
-For larger datasets or materially higher concurrency, the source architecture recommends moving the calculation workload toward a dedicated financial database or ERP environment rather than forcing Excel beyond its intended operating range. 
+1. **Update the reporting period.** Change the active month in `SYS_Parameters`.
+2. **Append the latest transactions.** Add the latest bank or payment records to `INP_Transactions`. Expenditure remains positive; refunds or reversals remain negative.
+3. **Review validation.** Check the system health indicator and investigate the exception table before treating reporting output as final.
+4. **Maintain classification rules.** If recurring transactions appear as `Unmapped`, add the appropriate keyword and category mapping to `DIM_CostMapping`.
+5. **Issue management output.** Review `DASH_Management` and `RPT_BudgetVariance`, and use `ENG_Allocation` for owner-level assessment or statement preparation where required.
 
 ### Troubleshooting
 
-**`#SPILL!` appears in a calculation area**
-
-The most common cause is a manually entered value, space, or other content blocking the intended spill range. Clear the obstructing cells and allow the dynamic-array formula to expand. 
-
-**Changing the reporting month does not update the dashboard**
-
-Check Excel's calculation mode. If it is set to **Manual**, switch it to **Automatic**, or force a recalculation with `F9`. 
-
-**A transaction remains unmapped**
-
-Review the transaction description against `DIM_CostMapping`. Add a sufficiently specific keyword and corresponding category/subcategory rather than manually overriding the calculated output.
-
-**A transaction is flagged as a duplicate**
-
-Treat the flag as an investigation signal. Confirm the reference number, date, payee, amount, and supporting payment record before deciding whether the transaction is actually duplicated.
-
-**Owner assessments appear inconsistent**
-
-First verify the owner master, square footage, allocation weights, and active allocation method. The allocation engine depends directly on these master-data inputs.
+- **`#SPILL!` appears in a calculation area:** Clear any manually entered values, spaces, or text obstructing the dynamic-array spill range.
+- **Changing the reporting month does not update the dashboard:** Verify Excel's calculation mode is set to **Automatic**, or force recalculation with `F9`.
+- **A transaction remains unmapped:** Review the transaction description against `DIM_CostMapping` and add a specific keyword rule rather than manually overriding calculated cells.
+- **A transaction is flagged as a duplicate:** Treat the flag as an investigation prompt—confirm the reference number, date, payee, amount, and source invoice before concluding a double payment occurred.
+- **Owner assessments appear inconsistent:** Verify `DIM_Owners` unit IDs, square footage, weights, and the active allocation method in `SYS_Parameters`.
 
 ### Technical Boundary
 
-This workbook is a **decision-support and operational control layer**, not a statutory accounting system.
-
-It is intended to improve the path from:
-
-```text
-Raw Financial Activity
-        ↓
-Classification
-        ↓
-Validation
-        ↓
-Budget / Actual Analysis
-        ↓
-Allocation
-        ↓
-Management Decision
-```
-
-It does not eliminate the need for appropriate accounting review, source-document retention, HOA governing-document requirements, or professional judgment regarding the legally applicable assessment methodology.
+This workbook is a **decision-support and operational control layer**, not a statutory accounting system. It does not eliminate the need for appropriate accounting review, source-document retention, adherence to HOA governing documents (CC&Rs/bylaws), or professional judgment regarding legally applicable assessment methods.
 
 </details>
 
+---
+
+## Questions, Feedback & Ongoing Product Updates
+
+This repository supports **HOA Budget & Accounting Spreadsheet**. The workbook is maintained and improved through practical use and community feedback. Use the links below to keep reproducible defects separate from general usage questions and product ideas.
+
+- **Questions & workflow fit:** [Ask a question in Theseus Workshop Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement or discuss a use case](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open a HOA Budget & Accounting Spreadsheet bug report](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet/issues/new?template=bug-report.yml) *(include the affected workflow, Excel version, and steps to reproduce)*
+- **Product updates & changelog:** [Follow Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy reminder: Share anonymized or synthetic sample data only. Do not publish property-owner names, unit-owner contact details, vendor contracts, unredacted bank statements, accounting exports, invoices, payment records, credentials, or confidential HOA documents in public GitHub Issues or Discussions. For the browser-based trial experience, do not upload production HOA data unless you have independently reviewed its current data-handling behavior and confirmed it is appropriate for your use; this README does not claim that browser data is processed only on your device or is never transmitted or retained.*
 
 ---
 
-### Other Tools in This Series
+## About Theseus Workshop
 
-* **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Which projects are drifting on time cost or margin? — Analyze project labor cost allocation and profitability across active project portfolios.
-* **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — Which operational dimension is costing the most revenue and does the financial leakage demand immediate intervention? — Convert structured cafe observations into a weighted diagnostic score financial leakage estimate and prioritized corrective action list.
-* **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — Is the menu consistently priced across all modifier combinations and sizes or are there hidden pricing errors waiting to surface? — Centralize restaurant menu configuration modifier pricing rules and POS-ready menu data into one governed source of truth.
-* **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — Which wedding planning tasks costs and timelines need coordination? — Coordinate vendor management task tracking and budget control across wedding planning workflows.
-* **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Is labor capacity being utilized efficiently or does the operation need different staffing or scheduling? — Transform production plans and labor data into capacity utilization labor cost allocation and staffing decisions.
-* **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — What does Cin7 operating data say about business performance? — Translate Cin7 inventory and operations data into actionable business performance insights.
-* **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Which employees and projects are at risk of delivery failure and where should management intervene before deadlines pass? — Connect annual work planning execution tracking weighted performance evaluation and management reporting into one continuous operational workflow.
-* **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Which units are losing revenue through undetected vacancy and which turnovers need immediate action? — Transform booking records into live occupancy status vacancy intelligence and operational alerts across an entire rental portfolio.
-* **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Is the organization burning through annual workforce capacity faster than planned and which departments need intervention before overtime costs spiral? — Consolidate payroll spending annual contracted hours overtime ratios and workforce utilization into one cross-department capacity planning framework.
-* **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — Are warehouse billing charges accurate and traceable to underlying operational records? — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
-* **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — What is a defensible, auditable bid price for this commercial MEP project? — Estimate and track commercial MEP project costs from takeoff to final bid submission.
-* **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Why does the SKU-level landed cost from my ERP differ from the freight forwarder's API, and which allocation method is causing the margin erosion? — Reconcile and benchmark landed cost calculations against a practitioner template to trace SKU-level cost allocation differences to their underlying accounting logic.
-* **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — What is my true total cost of homeownership, including all hidden expenses? — Calculate the total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
-* **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Will my current crew be able to handle the workload when project dates shift and overlap? — Forecast crew demand and staffing gaps across a 12-month horizon to support capacity planning decisions.
-* **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — How will my construction project's cash flow and planned progress unfold over time based on the schedule? — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers.
-* **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Will our shift-level welding schedule run without line-stop material shortages? — Calculate BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
+**Practical industry frameworks, simplified into everyday Excel tools.**
+
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+
+- **Get this tool:** [Theseus Workshop Product Page](https://theseusworkshop.com/l/stwjpi?utm_source=github&utm_medium=GitHub%20README)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)
+
+### Companion Tools
+
+- **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Track live occupancy status, undetected vacancy revenue loss, and unit turnover actions across residential rental portfolios.
+- **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — Calculate the true total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
+- **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — Estimate and audit commercial mechanical and plumbing bids when evaluating major property or building repair proposals.
+- **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — Convert repair or renovation schedules into time-phased cash flow S-curves and planned progress trackers for reserve-funded capital projects.
 
 ---
 
-## Questions, Feedback & Product Updates
+## License
 
-This repository supports **HOA Budget & Accounting Spreadsheet**. Use the channels below to keep reproducible defects separate from general usage questions and product ideas.
+The documentation, browser trial source files, and repository assets in this GitHub repository are released under the **Apache License 2.0**. See the repository [`LICENSE`](LICENSE) file for the complete license text.
 
-- **Report a reproducible technical issue:** [Open a HOA Budget & Accounting Spreadsheet bug report](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet/issues/new?template=bug-report.yml). Include the affected workflow, software environment, and steps to reproduce.
-- **Ask a usage question:** [Theseus Workshop community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Suggest an improvement or discuss a use case:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Follow product announcements:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+The downloadable commercial Excel workbook (`.xlsx`) distributed through Theseus Workshop is governed by the license and purchase terms stated on its [product page](https://theseusworkshop.com/l/stwjpi?utm_source=github&utm_medium=GitHub%20README).
 
-### Privacy & Safe Examples
+---
 
-Do not publish customer, supplier, employee, property-owner, traveler, tenant, transaction, booking, payment, or other confidential business information in public GitHub Issues or Discussions. Do not attach unredacted accounting exports, bank statements, invoices, contracts, identity documents, credentials, or complete operational datasets.
+## Stay Connected with Theseus Workshop
 
-Use synthetic examples wherever possible. If a real-world example is necessary, remove direct and indirect identifiers and commercially sensitive values. Column names, fabricated sample rows, approximate row counts, exact error messages, and expected-versus-actual results are usually enough to reproduce a problem.
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
 
-For any free browser-based demo, do not upload production data until you have independently reviewed the demo's current privacy and data-handling information and confirmed that its use is appropriate. This README does not claim that browser data is processed only on your device or is never transmitted or retained.
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
 
-### License
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
 
-This project is released under the **Apache License 2.0**.
-
-See the repository `LICENSE` file for the complete license text.
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your HOA financial planning clearer, smoother, and more rewarding.
