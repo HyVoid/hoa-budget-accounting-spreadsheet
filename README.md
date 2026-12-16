@@ -870,7 +870,7 @@ Theseus Workshop turns established business and operational logic into practical
 ### Companion Tools
 
 - **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Track live occupancy status, undetected vacancy revenue loss, and unit turnover actions across residential rental portfolios.
-- **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — Calculate the true total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
+- **[homeowner-management](https://github.com/HyVoid/homeowner-management)** — Calculate the true total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
 - **[commercial-plumbing-estimating](https://github.com/HyVoid/commercial-plumbing-estimating)** — Estimate and audit commercial mechanical and plumbing bids when evaluating major property or building repair proposals.
 - **[Construction-Cash-Flow-schedule](https://github.com/HyVoid/Construction-Cash-Flow-schedule)** — Convert repair or renovation schedules into time-phased cash flow S-curves and planned progress trackers for reserve-funded capital projects.
 
